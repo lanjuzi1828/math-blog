@@ -1,8 +1,17 @@
 # Mathematical Notebook
 
-[Read the blog](https://lanjuzi1828.github.io/math-blog/) 
+[Blog](https://lanjuzi1828.github.io/math-blog/) · [New post](https://github.com/lanjuzi1828/math-blog/new/main/posts)
 
-Copy rotation.qmd to a new file in the repository root, e.g. smith.qmd.
-Edit the title, description, date, categories and body. Keep index.qmd for the homepage.
-Run `quarto preview` locally. A push to main rebuilds GitHub Pages automatically.
-All files in this repository are public, including draft sources.
+Write in `posts/`. Create a file such as `posts/smith.qmd` with a unique name.
+
+```markdown
+---
+title: "Smith inequality"
+date: 2026-12-20
+---
+
+Let $G$ be a finite group.
+```
+
+Run `quarto preview` from the repository root. Push to `main` to publish.
+All committed files are public. Keep the alias in `posts/rotation.qmd` only on that post.

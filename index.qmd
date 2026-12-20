@@ -1,7 +1,7 @@
 ---
 pagetitle: Notes
 listing:
-  contents: "*.qmd"
+  contents: posts
   type: default
   sort: date desc
   fields: [date, title]
