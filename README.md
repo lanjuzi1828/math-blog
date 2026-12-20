@@ -1,6 +1,6 @@
 # Mathematical Notebook
 
-[Read the blog](https://lanjuzi1828.github.io/math-blog/) · [Homepage](https://sites.google.com/view/gxyan/home)
+[Read the blog](https://lanjuzi1828.github.io/math-blog/) 
 
 Copy rotation.qmd to a new file in the repository root, e.g. smith.qmd.
 Edit the title, description, date, categories and body. Keep index.qmd for the homepage.
