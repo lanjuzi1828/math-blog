@@ -14,7 +14,7 @@ website:
 format:
   html:
     theme: cosmo
-    css: styles.css
+    css: notebook.css
     html-math-method: mathml
     lang: en
     date-format: "MMM D, YYYY"

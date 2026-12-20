@@ -1,0 +1,46 @@
+body {
+  font: 19px/1.6 Georgia, "Times New Roman", serif;
+  background: white;
+  color: #111;
+}
+a, .navbar .nav-link, div.quarto-post .listing-title a {
+  color: #153d85 !important;
+  text-underline-offset: 3px;
+}
+a:hover { text-decoration: underline !important; }
+.navbar { background: white !important; padding: 0; }
+.navbar .navbar-container {
+  max-width: 760px;
+  margin: 2rem auto 0;
+  padding: 0 0 .6rem;
+  border-bottom: 1px solid #ddd;
+}
+.navbar .navbar-brand { font-size: 1.45rem; color: #111 !important; }
+.navbar .nav-link { font-size: 1rem; padding-right: 0 !important; }
+.navbar-toggler { display: none; }
+.navbar #navbarCollapse { display: flex !important; flex-basis: auto; }
+h1.title { font-size: 1.8rem; font-weight: normal; }
+h2 { font-size: 1.3rem; border: 0; padding: 0; }
+#quarto-margin-sidebar, .quarto-categories, .description,
+.quarto-title-meta-heading, #title-block-header:empty { display: none !important; }
+.quarto-title-meta-contents, .listing-date { font-size: 1rem; color: #555; }
+div.quarto-listing { padding-top: 0; }
+div.quarto-listing div.quarto-post {
+  display: flex;
+  flex-flow: row-reverse nowrap;
+  align-items: baseline;
+  gap: 1rem;
+  margin: 0;
+  padding: .35rem 0;
+  border: none;
+}
+div.quarto-post .metadata { flex: 0 0 7rem !important; padding: 0 !important; }
+div.quarto-post .body { flex: 1 1 auto !important; padding: 0 !important; }
+div.quarto-post h3.listing-title { font: inherit; margin: 0; }
+div.quarto-post .listing-title a { text-decoration: underline; }
+math[display=block] { overflow-x: auto; padding: .4em 0; }
+@media(max-width: 810px) {
+  .navbar .navbar-container { margin: 1rem 1.5rem 0; }
+  div.quarto-listing div.quarto-post { flex-direction: column-reverse; gap: 0; }
+  div.quarto-post .metadata { flex-basis: auto !important; }
+}
