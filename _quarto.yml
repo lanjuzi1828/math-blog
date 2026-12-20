@@ -1,0 +1,25 @@
+project:
+  type: website
+  render: ["*.qmd"]
+website:
+  title: "Guangxi Yan"
+  site-url: https://lanjuzi1828.github.io/math-blog/
+  favicon: mark.svg
+  navbar:
+    logo: mark.svg
+    right:
+      - text: Notes
+        href: index.qmd
+      - text: "Homepage ↗"
+        href: https://sites.google.com/view/gxyan/home
+  page-footer:
+    left: "Guangxi Yan"
+    right: "Built with [Quarto](https://quarto.org)"
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    html-math-method: mathml
+    lang: en
+    date-format: "MMM D, YYYY"
+    link-external-newwindow: true

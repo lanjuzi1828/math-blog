@@ -1,0 +1,23 @@
+:root {--ink:#152f32;--accent:#11655d;--paper:#fcfbf7}
+body,.navbar,.nav-footer {background:var(--paper)!important;color:var(--ink)}
+body {font:19px/1.67 Georgia,"Times New Roman",serif}
+a,.navbar a,.navbar-brand,.nav-link.active {color:var(--accent)!important;text-underline-offset:4px}
+.navbar {border-bottom:1px solid #d5ded8;padding:14px 4%}
+.navbar-brand {font-size:23px}
+.navbar-logo {max-height:33px}
+.navbar-nav,.nav-footer,.eyebrow,.sectionlabel,.quarto-listing-category,.listing-categories,.metadata,#TOC,.quarto-title-meta {font:14px/1.55 system-ui,sans-serif}
+h1,h2,h3,.listing-title {font-family:Georgia,serif;font-weight:400;letter-spacing:-.025em}
+h1.title {font-size:clamp(34px,4vw,53px)}
+.mast {display:flex;align-items:center;justify-content:space-between;padding:55px 0 44px;gap:28px}
+.mast p {margin:0}
+.mast h1 {font-size:clamp(40px,5.2vw,76px);margin:14px 0 20px;line-height:1.02;letter-spacing:-.05em}
+.intro {max-width:670px}
+.intro p:last-child {max-width:490px;font-size:21px;color:#43595a}
+.orbits {width:clamp(240px,27vw,360px)}
+.eyebrow,.sectionlabel {font-size:12px;letter-spacing:.16em;font-weight:650;color:#944222;text-transform:uppercase}
+.sectionlabel {border-bottom:1px solid #90aaa1;padding-bottom:13px}
+.listing-title {font-size:29px;margin-bottom:10px}
+.listing-description a {color:var(--ink)!important}
+.theorem {padding:18px 24px;background:#edf3ec;border-left:3px solid var(--accent);margin:28px 0}
+math[display=block] {overflow-x:auto;padding:.4em 0}
+@media(max-width:760px){.mast{display:block;padding:24px 0 0}.orbits{width:180px;display:block;margin:18px auto}.intro p:last-child{font-size:18px}.listing-title{font-size:25px}}

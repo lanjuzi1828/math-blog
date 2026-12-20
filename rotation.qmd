@@ -1,0 +1,49 @@
+---
+title: "What two poles remember about a sphere"
+description: "Rotating a sphere gives equality in the Smith inequality. A free rotation of a torus shows how much the inequality can lose."
+date: 2026-12-19
+toc: true
+categories: [Example, Topology, Group actions]
+---
+Fix a prime $p$. Rotate the unit sphere in $\mathbb R^3$ through $2\pi/p$ about the vertical axis. Only the poles stay put. The equator disappears from the fixed set, yet the total dimension of homology stays exactly the same. How can two points account for a sphere?
+
+## Counting without degrees
+
+Write $b(X)=\sum_i \dim_{\mathbb F_p} H_i(X;\mathbb F_p)$, using **unreduced** homology.
+
+::: {#thm-smith}
+## Smith inequality
+
+For a finite $p$-group $G$ and a finite $G$-CW complex $X$,
+$$
+ b(X^G) \leq b(X).
+$$
+:::
+
+For the sphere, the two sides of @thm-smith count classes in different degrees.
+
+| Space | $b_0$ | $b_1$ | $b_2$ | Total |
+|:------|------:|------:|------:|------:|
+| Sphere | 1 | 0 | 1 | 2 |
+| Two poles | 2 | 0 | 0 | 2 |
+
+In fact, the inclusion of the poles sends both degree-zero generators to the same class. Equality of totals gives no injection on homology via inclusion.
+
+## Moving the surface off the axis
+
+Now rotate a torus of revolution around the same axis, with the axis passing through the hole. In angular coordinates the generator acts by
+$$
+(\theta,\varphi)\longmapsto(\theta+2\pi/p,\varphi).
+$$
+Every orbit has $p$ points. The fixed set is empty, so the comparison reads
+$$
+ 0 < 1+2+1=4.
+$$
+
+The rotation extends to a circle action, so each group element is homotopic to the identity. It acts trivially on homology, just as it did on the sphere.
+
+## Keeping the torus fixed
+
+For $p=2$ we can even keep the same space and compare the half-turn with the trivial action. Both induce the identity on every homology group. Their fixed sets have total Betti numbers zero and four respectively. The induced representation alone cannot tell us which case we are in.
+
+[← All notes](index.qmd)
