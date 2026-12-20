@@ -1,8 +1,31 @@
 ---
 pagetitle: Notes
 listing:
+  id: notes
   contents: posts
   type: default
-  sort: date desc
+  sort: ["date desc", "title asc"]
   fields: [date, title]
 ---
+
+::: {#notes}
+:::
+
+```{=html}
+<script>
+// Quarto sorts full timestamps. Group by the day displayed on the page.
+const notesList = document.querySelector("#listing-notes .list");
+if (notesList) {
+  const byTitle = new Intl.Collator("en", { sensitivity: "base" });
+  const rows = Array.from(notesList.children, el => ({
+    el,
+    day: el.querySelector(".listing-date")?.textContent.trim(),
+    title: el.querySelector(".listing-title")?.textContent.trim()
+  }));
+  rows.sort((a, b) => a.day === b.day
+    ? byTitle.compare(a.title, b.title)
+    : b.el.dataset.listingDateSort - a.el.dataset.listingDateSort);
+  for (const row of rows) notesList.append(row.el);
+}
+</script>
+```
