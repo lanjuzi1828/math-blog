@@ -1,6 +1,6 @@
 project:
   type: website
-  render: ["*.qmd"]
+  render: ["index.qmd", "posts/**/*.qmd"]
 website:
   title: "Guangxi Yan"
   site-url: https://lanjuzi1828.github.io/math-blog/
