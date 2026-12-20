@@ -1,26 +1,8 @@
 ---
-pagetitle: Mathematical Notebook
-page-layout: full
+pagetitle: Notes
 listing:
   contents: "*.qmd"
   type: default
   sort: date desc
-  fields: [date, title, description, categories]
-  id: notes
+  fields: [date, title]
 ---
-::: {.mast}
-::: {.intro}
-[GUANGXI YAN / MATHEMATICS]{.eyebrow}
-
-# Mathematical Notebook {.unlisted .unnumbered}
-
-Notes on symplectic geometry, Floer theory, and algebraic topology.
-:::
-
-![](orbits.svg){.orbits fig-alt="A family of nested closed curves in the plane"}
-:::
-
-## Notes {.unlisted .unnumbered .sectionlabel}
-
-::: {#notes}
-:::
