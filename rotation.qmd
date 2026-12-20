@@ -3,4 +3,7 @@ title: "test"
 date: 2026-12-20
 ---
 
-test
+This is a test document.
+$$
+\int_M \omega^n
+$$
